@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "collection": "ふれる。",
+  "items": [
+    {
+      "id": "light-threads",
+      "title": "Light Threads",
+      "description": "さわると糸が吸いつく。生きているみたいに。",
+      "url": "https://yoshiharumatsumoto-newtral.github.io/line-threads/",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/thumb-01.jpg",
+      "category": "Interactive Art",
+      "collection": "ふれる。"
+    },
+    {
+      "id": "dot-threads",
+      "title": "Dot Threads",
+      "description": "点が集まり、弾け、色が変わる。",
+      "url": "https://yoshiharumatsumoto-newtral.github.io/dot-threads/",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/thumb-02.jpg",
+      "category": "Interactive Art",
+      "collection": "ふれる。"
+    },
+    {
+      "id": "cosmic-rings",
+      "title": "Cosmic Rings",
+      "description": "触れると爆発する。スワイプで線を描く。",
+      "url": "https://yoshiharumatsumoto-newtral.github.io/cosmic-rings/",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/thumb-03.jpg",
+      "category": "Interactive Art",
+      "collection": "ふれる。"
+    },
+    {
+      "id": "line-curtain",
+      "title": "Line Curtain",
+      "description": "ラインに触れると音が鳴る。カーテンのように。",
+      "url": "https://yoshiharumatsumoto-newtral.github.io/noise/",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/thumb-05.jpg",
+      "category": "Interactive Art",
+      "collection": "ふれる。"
+    },
+    {
+      "id": "grid-wave",
+      "title": "Grid Wave",
+      "description": "タップで波が広がる。リズムが走る。",
+      "url": "https://yoshiharumatsumoto-newtral.github.io/reberb/",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/thumb-04.jpg",
+      "category": "Interactive Art",
+      "collection": "ふれる。"
+    }
+  ]
+}
