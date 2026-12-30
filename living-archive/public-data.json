@@ -64,9 +64,9 @@
       "url": "https://tile-wave-newtral.spry-clove-0963.chatgpt.site/",
       "category": "Interactive Art",
       "collection": "Motion",
-      "motif": "tile",
       "question": "デジタルの面に重力を与えると、何が見えてくる？",
-      "experiment": "傾きと回転を使って、波が伝わる感覚を試作。"
+      "experiment": "傾きと回転を使って、波が伝わる感覚を試作。",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/living-archive/thumbnails/tile-wave.jpg"
     },
     {
       "id": "parallax",
@@ -75,9 +75,9 @@
       "url": "https://parallax-sunpro.netlify.app/",
       "category": "Motion Graphics",
       "collection": "Design",
-      "motif": "flip",
       "question": "写真を並べるのではなく、空間をちらりと見せられないか？",
-      "experiment": "正方形のタイル、半開きの角度、内側と外側の陰影、イーズを調整。"
+      "experiment": "正方形のタイル、半開きの角度、内側と外側の陰影、イーズを調整。",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/living-archive/thumbnails/parallax.jpg"
     },
     {
       "id": "sculpture-of-sound",
@@ -86,9 +86,9 @@
       "url": "https://sculpture-of-sound.netlify.app/",
       "category": "Media Art",
       "collection": "Sound",
-      "motif": "sound",
       "question": "音を、目に見えるかたちとして捉えられないか？",
-      "experiment": "公開作品を開いて、音と形の関係を体験する。"
+      "experiment": "公開作品を開いて、音と形の関係を体験する。",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/living-archive/thumbnails/sculpture-of-sound.jpg"
     },
     {
       "id": "sound-engine",
@@ -97,9 +97,9 @@
       "url": "https://yoshiharumatsumoto-newtral.github.io/NWTRLsoundengine/",
       "category": "Creative Coding",
       "collection": "Sound",
-      "motif": "engine",
       "question": "Webを楽器として使うと、どんな体験ができる？",
-      "experiment": "実際の音の仕組みを触って調べる。"
+      "experiment": "実際の音の仕組みを触って調べる。",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/living-archive/thumbnails/sound-engine.jpg"
     },
     {
       "id": "cawasu",
@@ -108,9 +108,9 @@
       "url": "https://cawasu.pages.dev/",
       "category": "Social Design",
       "collection": "Prototype",
-      "motif": "dialogue",
       "question": "困難な対話を安全な環境で練習できないか？",
-      "experiment": "AIとの対話、自己分析、AIアシスト比較を試す。"
+      "experiment": "AIとの対話、自己分析、AIアシスト比較を試す。",
+      "image": "https://yoshiharumatsumoto-newtral.github.io/living-archive/thumbnails/cawasu.jpg"
     }
   ]
 }

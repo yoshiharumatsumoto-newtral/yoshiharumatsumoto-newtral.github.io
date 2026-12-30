@@ -12,14 +12,18 @@ nav .ref-link,.hero-meta .ref-link{color:var(--lime)}.hero-meta{flex-wrap:wrap}.
 
 .trails{margin:0 0 55px;padding-top:20px;border-top:1px solid var(--line)}.trails h2{font-size:31px;font-weight:520;letter-spacing:-.04em;margin:0}.trail-intro{margin:5px 0 18px;color:var(--muted);font-size:14px}.trail-themes{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.trail-themes button,.trail-actions button{border:1px solid #505548;background:transparent;color:var(--ink);padding:8px 13px;font-size:12px}.trail-themes button[aria-pressed=true]{background:var(--lime);color:var(--bg);border-color:var(--lime)}.trail-layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:22px}.trail-map{height:clamp(260px,30vw,380px);position:relative;background:radial-gradient(ellipse at 50% 45%,#303829 0%,#171915 68%);border:1px solid var(--line);overflow:hidden}.trail-map canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.trail-node{position:absolute;transform:translate(-50%,-50%);width:clamp(90px,12vw,152px);border:1px solid #606755;padding:0;background:var(--panel);text-align:left;transition:border-color .25s,box-shadow .25s}.trail-node[aria-pressed=true]{border-color:var(--lime);box-shadow:0 0 24px #d5f09135}.trail-node .art{aspect-ratio:1.65}.trail-node span:not(.motif-note){display:block;font-size:11px;padding:6px 7px;line-height:1.2;overflow-wrap:anywhere}.trail-info{border-top:1px solid var(--line);padding-top:10px;display:flex;flex-direction:column;gap:8px;min-width:0}.trail-info h3{font-size:clamp(24px,3.5vw,41px);letter-spacing:-.045em;line-height:1.1;font-weight:510;margin:0}.trail-info p{margin:0;font-size:14px;line-height:1.65}.trail-info .art{aspect-ratio:2.4;max-height:150px}.trail-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;align-items:center}.trail-actions button:disabled{opacity:.35;cursor:default}.trail-actions .outline{color:var(--lime)}.trail-actions [hidden]{display:none}.trail-note{font-size:11px;color:var(--muted)}@media(max-width:800px){.trail-layout{grid-template-columns:1fr;gap:16px}.trail-map{height:300px}.trail-node{width:clamp(88px,23vw,145px)}.trail-info .art{max-height:180px}}@media(max-width:365px){.trail-map{height:245px}.trail-node{width:80px}.trail-node span:not(.motif-note){font-size:10px}}
 
+
+.method-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:11px;color:var(--muted)}.method-meta time{font-variant-numeric:tabular-nums}.method-actions{display:flex;gap:12px;flex-wrap:wrap}.method-actions a{white-space:normal}.img-unavailable .pattern{border:none}.work .art img,.selected-art .art img{object-fit:cover}.work .art img[src*="sound-engine.jpg"],.selected-art .art img[src*="sound-engine.jpg"]{object-fit:contain;background:#000}.work .art img[src*="cawasu.jpg"],.selected-art .art img[src*="cawasu.jpg"]{object-fit:contain;background:#d5d5d4}
+::view-transition-group(archive-work-image){animation-duration:.58s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}::view-transition-old(root),::view-transition-new(root){animation-duration:.24s}
+@media(prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation-duration:.001ms!important}}
 </style></head><body>
 <header><div class="frame header-inner"><a href="./" aria-label="LIVING ARCHIVE ホーム">Newtral. / Civic Creative Lab.</a><nav aria-label="メインナビゲーション"><a href="#trails">Connections</a><a href="#works">Works</a><a href="#methods">Methods</a><a class="ref-link" href="https://newtral-references.spry-clove-0963.chatgpt.site/">References ↗</a><a href="https://yoshiharumatsumoto-newtral.github.io/">ふれる。 ↗</a></nav></div></header>
 <main class="frame">
 <section class="hero" aria-labelledby="hero-title"><div><h1 id="hero-title">LIVING<br>ARCHIVE<span>.</span></h1><p>つくることの記録。<br>作品と技術が出会い、<br>次の創作へつながる。</p><div class="hero-meta"><span><strong id="total">—</strong> 公開作品</span><a class="outline" href="#works">作品を見る ↓</a><a class="outline ref-link" href="https://newtral-references.spry-clove-0963.chatgpt.site/">リファレンスサイトを見る ↗</a></div><div class="now-showing" id="now-showing" hidden><div class="showing-meta"><span id="showing-category"></span><span id="showing-index"></span></div><a href="#selected" id="showing-title" aria-label="展示中の作品を詳しく見る"></a><p id="showing-question" class="showing-question"></p><div class="showing-progress" aria-hidden="true"><span id="showing-progress"></span></div></div></div><div class="exhibit"><div class="stage" id="stage" aria-label="動く作品ギャラリー"><span class="stage-center" aria-hidden="true">CREATIVE FIELD</span></div><div class="exhibit-footer"><span>自動展示 / ドラッグ・選択で探索</span><div class="exhibit-controls"><button type="button" id="next" disabled>次の作品</button><button type="button" id="pause" aria-pressed="false" disabled>一時停止</button></div></div></div></section>
-<section class="selected" id="selected" aria-label="選んだ作品"><div class="selected-art" id="selected-art"></div><div class="selected-info"><div class="selected-heading"><div><div class="eyebrow" id="selected-category"></div><h2 id="selected-title">読み込み中</h2></div><a class="outline" id="selected-link" target="_blank" rel="noopener noreferrer" hidden>体験する ↗</a></div><div class="selected-col"><h3>問い</h3><p id="question"></p></div><div class="selected-col"><h3>試したこと・体験の視点</h3><p id="experiment"></p></div></div></section>
+<section class="selected" id="selected" aria-label="選んだ作品"><div class="selected-art" id="selected-art"></div><div class="selected-info"><div class="selected-heading"><div><div class="eyebrow" id="selected-category"></div><h2 id="selected-title" tabindex="-1">読み込み中</h2></div><a class="outline" id="selected-link" target="_blank" rel="noopener noreferrer" hidden>体験する ↗</a></div><div class="selected-col"><h3>問い</h3><p id="question"></p></div><div class="selected-col"><h3>試したこと・体験の視点</h3><p id="experiment"></p></div></div></section>
 <section class="trails" id="trails" aria-labelledby="trails-heading"><h2 id="trails-heading">Connections</h2><p class="trail-intro">作品を横断して、ひとつの問いから次の問いへ。気になるつながりを巡る。</p><div class="trail-themes" id="trail-themes" aria-label="巡るテーマ"></div><div class="trail-layout"><div class="trail-map" id="trail-map" aria-label="作品のつながり"><canvas id="trail-canvas" aria-hidden="true"></canvas></div><div class="trail-info" aria-live="polite"><div class="eyebrow" id="trail-step">作品のつながり</div><div id="trail-art"></div><h3 id="trail-title">読み込み中</h3><p id="trail-question"></p><div class="trail-note">関連の見立て / 編集上の仮説</div><p id="trail-text"></p><div class="trail-actions"><button type="button" id="trail-prev" disabled>前の作品</button><button type="button" id="trail-next" disabled>次の作品</button><a class="outline" id="trail-open" hidden>作品を体験 ↗</a></div></div></div></section>
 <section id="works" aria-labelledby="works-heading"><div class="tools"><div><h2 id="works-heading">Works</h2><div class="meta" id="count" aria-live="polite">読み込み中</div></div><input type="search" id="search" placeholder="作品を探す" aria-label="公開作品を検索" autocomplete="off"></div><div id="grid" class="grid"></div><p id="status" class="status" role="status"></p></section>
-<section id="methods" class="methods" aria-labelledby="method-heading"><h2 id="method-heading">Methods</h2><article class="method"><div><div class="eyebrow">01 / 採用した技法</div><h3>Sphere &amp; inertia</h3></div><div><p>MotionSites「Renn」の球面配置・慣性回転を抜き出し、Newtral.の作品カードへ応用。このページのギャラリーそのものが、一つの実験です。</p><p>鑑賞モードでは作品ごとに問いを約11秒表示し、カードが次の焦点へゆっくり移動します。手動で探索する場合は自動展示を止められます。</p><a href="https://motionsites.ai/design/sphere-gallery" target="_blank" rel="noopener noreferrer">参考：Renn / MotionSites ↗</a> ・ <a href="https://motionsites.ai/terms" target="_blank" rel="noopener noreferrer">利用条件 ↗</a></div></article><article class="method"><div><div class="eyebrow">02 / 採用した技法</div><h3>Path &amp; waypoints</h3></div><div><p>MotionSites「Bakery Tour」の経路上の位置補間とイーズを、作品のつながりを巡るConnectionsに応用。元の店舗素材は使わず、公開作品と問いを地図として結びます。</p><a href="https://github.com/Motionsites-AI/bakery-tour" target="_blank" rel="noopener noreferrer">参考：Bakery Tour ↗</a> ・ <a href="https://github.com/Motionsites-AI/bakery-tour/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License ↗</a></div></article><article class="method"><div><div class="eyebrow">03 / 創作の考え方</div><h3>RECONSTRUCTION</h3></div><div><p>描画でも、画像処理でもない。参照から構図・重心・比率・方向・密度・余白を読み取り、別の視覚言語で再構築する。</p><p>作品をそのまま真似るのではなく、構造を理解して別の表現に活かす。</p></div></article></section>
+<section id="methods" class="methods" aria-labelledby="method-heading"><h2 id="method-heading">Methods</h2><p class="meta" id="adoption-summary">サイト自身がどのように変化したか。</p><div id="adoption-list" aria-live="polite"></div><article class="method"><div><div class="eyebrow">創作の考え方</div><h3>RECONSTRUCTION</h3></div><div><p>描画でも、画像処理でもない。参照から構図・重心・比率・方向・密度・余白を読み取り、別の視覚言語で再構築する。</p><p>作品をそのまま真似るのではなく、構造を理解して別の表現に活かす。</p></div></article></section>
 </main><footer class="frame foot"><span>© Newtral. Inc / Civic Creative Lab.</span><a href="https://github.com/yoshiharumatsumoto-newtral/yoshiharumatsumoto-newtral.github.io/tree/main/living-archive" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer>
 <script>
 "use strict";
@@ -28,11 +32,11 @@ let records=[],nodes=[],active=null,playing=false,visible=true,raf=0,showElapsed
 const mq=matchMedia("(prefers-reduced-motion: reduce)");
 function make(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n}
 function allowedURL(s){try{const u=new URL(s);return u.protocol==="https:"&&!u.username&&!u.password?u.href:null}catch{return null}}
-function motif(r,unavailable=false){const art=make("div",null,"motif "+(unavailable?"img-unavailable":r.motif||"img-unavailable")),p=make("div",null,"pattern");art.setAttribute("aria-hidden","true");let count=["tile","flip"].includes(r.motif)?25:["sound","engine"].includes(r.motif)?11:r.motif==="dialogue"?2:0;for(let i=0;i<count;i++){let j=make("i");j.style.setProperty("--angle",((i%7)*13-21)+"deg");j.style.setProperty("--h",(20+75*Math.abs(Math.sin(i*1.8)))+"%");p.append(j)}art.append(p,make("span",unavailable?"画像未登録":"コンセプト図","motif-note"));return art}
-function art(r){const a=make("div",null,"art");if(r.image){const img=make("img");img.src=r.image;img.alt=r.title;img.loading="lazy";img.addEventListener("error",()=>a.replaceChildren(motif(r,true)),{once:true});a.append(img)}else a.append(motif(r));return a}
+function motif(r,unavailable=false){const art=make("div",null,"motif "+(unavailable?"img-unavailable":r.motif||"img-unavailable")),p=make("div",null,"pattern");art.setAttribute("aria-hidden","true");let count=unavailable?0:["tile","flip"].includes(r.motif)?25:["sound","engine"].includes(r.motif)?11:r.motif==="dialogue"?2:0;for(let i=0;i<count;i++){let j=make("i");j.style.setProperty("--angle",((i%7)*13-21)+"deg");j.style.setProperty("--h",(20+75*Math.abs(Math.sin(i*1.8)))+"%");p.append(j)}art.append(p,make("span",unavailable?"画像未登録":"コンセプト図","motif-note"));return art}
+function art(r){const a=make("div",null,"art");if(r.image){const img=make("img");img.src=r.image;img.alt=r.title;img.loading="lazy";img.addEventListener("error",()=>a.replaceChildren(motif(r,true)),{once:true});a.append(img)}else a.append(motif(r,true));return a}
 function external(a,r){a.href=r.url;a.target="_blank";a.rel="noopener noreferrer"}
 function select(r,scroll=false){active=r.id;$("selected-art").replaceChildren(art(r));$("selected-category").textContent=r.category+" / "+r.collection;$("selected-title").textContent=r.title;$("question").textContent=r.question||r.description;$("experiment").textContent=r.experiment||"公開作品を開いて体験する。";external($("selected-link"),r);$("selected-link").hidden=false;for(const n of nodes)n.el.setAttribute("aria-pressed",String(n.r.id===active));$("now-showing").hidden=false;$("showing-category").textContent=r.category+" / "+r.collection;$("showing-index").textContent=String(records.indexOf(r)+1).padStart(2,"0")+" / "+String(records.length).padStart(2,"0");$("showing-title").textContent=r.title+" ↘";$("showing-title").setAttribute("aria-label",r.title+"を詳しく見る");$("showing-question").textContent=r.question||r.description;showElapsed=0;updateProgress();if(scroll)$("selected").scrollIntoView({behavior:mq.matches?"auto":"smooth",block:"center"})}
-function render(){const q=$("search").value.trim().toLowerCase(),list=records.filter(r=>[r.title,r.description,r.category,r.collection,r.question,r.experiment].join(" ").toLowerCase().includes(q));grid.replaceChildren();$("count").textContent=list.length+" / "+records.length+" 公開作品";if(!list.length){grid.append(make("p","該当する作品はありません。","empty"));return}for(const r of list){const card=make("article",null,"work"),info=make("div",null,"info"),actions=make("div",null,"card-actions"),details=make("button","思考を読む"),open=make("a","体験する ↗");details.type="button";details.addEventListener("click",()=>{stop();select(r,true);focusCard(r)});external(open,r);actions.append(details,open);info.append(make("h3",r.title),make("p",r.description),make("small",r.category+" / "+r.collection),actions);card.append(art(r),info);grid.append(card)}}
+function render(){const q=$("search").value.trim().toLowerCase(),list=records.filter(r=>[r.title,r.description,r.category,r.collection,r.question,r.experiment].join(" ").toLowerCase().includes(q));grid.replaceChildren();$("count").textContent=list.length+" / "+records.length+" 公開作品";if(!list.length){grid.append(make("p","該当する作品はありません。","empty"));return}for(const r of list){const card=make("article",null,"work"),info=make("div",null,"info"),actions=make("div",null,"card-actions"),details=make("button","思考を読む"),open=make("a","体験する ↗");details.type="button";details.addEventListener("click",()=>openDetail(r,card));external(open,r);actions.append(details,open);info.append(make("h3",r.title),make("p",r.description),make("small",r.category+" / "+r.collection),actions);card.append(art(r),info);grid.append(card)}observeWorks()}
 /* Adapted from user-supplied MotionSites Renn sphere-gallery: Fibonacci point distribution and inertial damping. Original styling, authored visuals, plain DOM projection; no template media or raw template distribution. https://motionsites.ai/design/sphere-gallery */
 const fib=(i,n)=>{const r=2/n,y=i*r-1+r/2,l=Math.sqrt(Math.max(0,1-y*y)),a=Math.PI*(3-Math.sqrt(5))*i;return{x:Math.cos(a)*l,y,z:Math.sin(a)*l}};
 let target=.2,smooth=target,targetY=-.14,smoothY=targetY,vx=0,vy=0,last=0,gesture=null;
@@ -99,5 +103,86 @@ function trailSelect(i,animate=true){if(i<0||i>=trailItems.length)return;trailIn
 function trailSet(i){if(trailRAF)cancelAnimationFrame(trailRAF);trailRAF=0;trailTheme=i;const t=TRAILS[i];trailItems=t.ids.map((id,j)=>({r:records.find(r=>r.id===id),note:t.notes[j]})).filter(x=>x.r);trailNodes.forEach(b=>b.remove());trailNodes=[];Array.from($("trail-themes").children).forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));trailItems.forEach(({r},j)=>{const b=make("button",null,"trail-node");b.type="button";b.style.left=trailPath[j][1]*100+"%";b.style.top=trailPath[j][2]*100+"%";b.setAttribute("aria-label",r.title+"のつながりを見る");b.append(art(r),make("span",r.title));b.addEventListener("click",()=>trailSelect(j));$("trail-map").append(b);trailNodes.push(b)});if(trailItems.length)trailSelect(0,false);else{$("trail-title").textContent="作品未登録";$("trail-open").hidden=true;$("trail-prev").disabled=$("trail-next").disabled=true;$("trail-art").replaceChildren();$("trail-question").textContent=$("trail-text").textContent="";trailPaint()}}
 function setupTrails(){TRAILS.forEach((t,i)=>{const b=make("button",t.name);b.type="button";b.setAttribute("aria-pressed","false");b.addEventListener("click",()=>trailSet(i));$("trail-themes").append(b)});$("trail-prev").addEventListener("click",()=>trailSelect(trailIndex-1));$("trail-next").addEventListener("click",()=>trailSelect(trailIndex+1));new ResizeObserver(trailPaint).observe($("trail-map"));mq.addEventListener("change",()=>{if(mq.matches){if(trailRAF)cancelAnimationFrame(trailRAF);trailRAF=0;trailPos=trailIndex;trailPaint()}});trailSet(0)}
 
-async function init(){try{const response=await fetch("public-data.json",{cache:"no-cache"});if(!response.ok)throw Error("HTTP");const d=await response.json();if(d.schema_version!==1||!Array.isArray(d.items))throw Error("schema");records=d.items.filter(r=>r&&typeof r.title==="string"&&allowedURL(r.url)).map(r=>({...r,url:allowedURL(r.url),image:r.image?allowedURL(r.image):null}));if(!records.length)throw Error("empty");$("total").textContent=records.length;setupOrbit();select(records[0]);focusCard(records[0]);render();setupTrails();$("status").textContent="公開済みの作品を順次追加しています。"}catch(e){$("count").textContent="公開データを読み込めませんでした";$("status").textContent="時間をおいて再読み込みしてください。"}}init();
+
+/* Adapted from Codrops Image To Grid Transition: getInitialPosition/getDistance,
+   and capture-before-layout / animate-to-new-position FLIP pattern.
+MIT License
+
+Copyright (c) 2009 - 2021 [Codrops](https://tympanus.net/codrops)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/
+let worksObserver=null,detailTransition=null;
+function getInitialPosition(element,distanceDifference=22){
+  const rect=element.getBoundingClientRect();
+  const elCenter={x:rect.left+rect.width/2,y:rect.top+rect.height/2};
+  const angle=Math.atan2(Math.abs(innerHeight/2-elCenter.y),Math.abs(innerWidth/2-elCenter.x));
+  const x=Math.abs(Math.cos(angle)*distanceDifference),y=Math.abs(Math.sin(angle)*distanceDifference);
+  return{x:elCenter.x<innerWidth/2?-x:x,y:elCenter.y<innerHeight/2?-y:y};
+}
+function getDistance(element){const r=element.getBoundingClientRect();return Math.hypot(r.left+r.width/2-innerWidth/2,r.top+r.height/2-innerHeight/2)}
+function observeWorks(){
+  worksObserver?.disconnect();
+  if(mq.matches||!("IntersectionObserver"in window)||!Element.prototype.animate)return;
+  worksObserver=new IntersectionObserver(entries=>{for(const e of entries){if(!e.isIntersecting)continue;worksObserver.unobserve(e.target);if(mq.matches)continue;const {x,y}=getInitialPosition(e.target);const delay=Math.min(180,getDistance(e.target)*.15);e.target.animate([{transform:"translate("+x+"px,"+y+"px)",opacity:.72},{transform:"translate(0,0)",opacity:1}],{duration:480,delay,easing:"cubic-bezier(.2,.8,.2,1)",fill:"none"});}}, {threshold:.14});
+  for(const card of grid.querySelectorAll(".work"))worksObserver.observe(card)
+}
+function openDetail(r,card){
+  stop();
+  const focus=()=>{$("selected-title").focus({preventScroll:true});focusCard(r)};
+  if(mq.matches||!document.startViewTransition||detailTransition){select(r,true);focus();return}
+  const from=card.querySelector(".art"),old=$("selected-art").querySelector(".art");
+  if(!from){select(r,true);focus();return}
+  old?.style.removeProperty("view-transition-name");
+  from.style.viewTransitionName="archive-work-image";
+  try{
+    const transition=document.startViewTransition(()=>{
+      from.style.removeProperty("view-transition-name");
+      select(r,false);
+      const to=$("selected-art").querySelector(".art");if(to)to.style.viewTransitionName="archive-work-image";
+      // Use the captured image as the common element instead of copying the template.
+      $("selected").scrollIntoView({behavior:"instant",block:"center"});focus();
+    });
+    detailTransition=transition;
+    transition.finished.catch(()=>{}).finally(()=>{from.style.removeProperty("view-transition-name");$("selected-art").querySelector(".art")?.style.removeProperty("view-transition-name");if(detailTransition===transition)detailTransition=null});
+  }catch{from.style.removeProperty("view-transition-name");select(r,true);focus()}
+}
+mq.addEventListener("change",()=>{if(mq.matches){detailTransition?.skipTransition?.();worksObserver?.disconnect();for(const el of grid.querySelectorAll(".work"))el.getAnimations?.().forEach(a=>a.cancel())}else observeWorks()});
+async function loadAdoptions(){
+  const list=$("adoption-list"),summary=$("adoption-summary");
+  try{
+    const res=await fetch("reference-adoptions.json",{cache:"no-cache"});if(!res.ok)throw Error("fetch");
+    const d=await res.json();if(d.schema_version!==1||!Array.isArray(d.items))throw Error("schema");
+    const items=d.items.filter(i=>i&&typeof i.title==="string"&&allowedURL(i.source_url)&&allowedURL(i.license_url));
+    summary.textContent=items.length+"つの技法を、このサイトで実際に使用。";
+    for(const i of items){
+      const article=make("article",null,"method"),left=make("div"),right=make("div"),meta=make("div",null,"method-meta"),date=make("time",i.date),actions=make("div",null,"method-actions");
+      date.dateTime=i.date;meta.append(date,make("span","採用した技法"));left.append(meta,make("h3",i.title));
+      right.append(make("p",i.description));const source=make("a",i.source+" ↗"),license=make("a",i.license+" ↗");
+      external(source,{url:allowedURL(i.source_url)});external(license,{url:allowedURL(i.license_url)});actions.append(source,license);
+      if(["#works","#trails","#hero-title"].includes(i.target)){const target=make("a",i.target_label+" を見る");target.href=i.target;actions.append(target)}
+      if(typeof i.commit==="string"&&/^[a-f0-9]{40}$/.test(i.commit)){const git=make("a","変更履歴 ↗");external(git,{url:"https://github.com/yoshiharumatsumoto-newtral/yoshiharumatsumoto-newtral.github.io/commit/"+i.commit});actions.append(git)}
+      right.append(actions);article.append(left,right);list.append(article)
+    }
+  }catch(e){summary.textContent="技法記録は現在読み込めません。作品は引き続き閲覧できます。"}
+}
+
+async function init(){try{const response=await fetch("public-data.json",{cache:"no-cache"});if(!response.ok)throw Error("HTTP");const d=await response.json();if(d.schema_version!==1||!Array.isArray(d.items))throw Error("schema");records=d.items.filter(r=>r&&typeof r.title==="string"&&allowedURL(r.url)).map(r=>({...r,url:allowedURL(r.url),image:r.image?allowedURL(r.image):null}));if(!records.length)throw Error("empty");$("total").textContent=records.length;setupOrbit();select(records[0]);focusCard(records[0]);render();setupTrails();$("status").textContent="公開済みの作品を順次追加しています。"}catch(e){$("count").textContent="公開データを読み込めませんでした";$("status").textContent="時間をおいて再読み込みしてください。"}}init();loadAdoptions();
 </script></body></html>

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "sphere-inertia",
+      "date": "2026-12-28",
+      "title": "Sphere & inertia",
+      "source": "MotionSites / Renn",
+      "source_url": "https://motionsites.ai/design/sphere-gallery",
+      "license": "MotionSites 利用条件（ユーザー提供コードを改変）",
+      "license_url": "https://motionsites.ai/terms",
+      "description": "球面配置と慣性回転を作品カードに移植。問いと焦点が約11秒ごとに移り、操作せずに鑑賞できる。",
+      "target": "#hero-title",
+      "target_label": "CREATIVE FIELD",
+      "commit": "d89145b8d65799d7af658ab7387170e7e0843ceb"
+    },
+    {
+      "id": "path-waypoints",
+      "date": "2026-12-30",
+      "title": "Path & waypoints",
+      "source": "MotionSites / Bakery Tour",
+      "source_url": "https://github.com/Motionsites-AI/bakery-tour",
+      "license": "MIT",
+      "license_url": "https://github.com/Motionsites-AI/bakery-tour/blob/main/LICENSE",
+      "description": "経路の補間とイーズを、作品のつながりを巡るConnectionsに転用。波・音・操作の3視点で作品を横断する。",
+      "target": "#trails",
+      "target_label": "Connections",
+      "commit": "ae579c75bac66f83f5b4b06036afc68105409114"
+    },
+    {
+      "id": "image-grid-continuity",
+      "date": "2026-12-30",
+      "title": "Image-to-detail continuity",
+      "source": "Codrops / Image To Grid Transition",
+      "source_url": "https://github.com/codrops/ImageToGridTransition",
+      "license": "MIT",
+      "license_url": "https://github.com/codrops/ImageToGridTransition/blob/main/LICENSE",
+      "description": "中心からの距離・方向でグリッドに穏やかな出現差をつける処理を改変。作品画像から詳しい思考へ、対応ブラウザでは同じ画像を引き継ぐ遷移にする。",
+      "target": "#works",
+      "target_label": "Works",
+      "source_revision": "d8e99497ebc9837128751dea0973ac097cd27af8"
+    }
+  ]
+}
