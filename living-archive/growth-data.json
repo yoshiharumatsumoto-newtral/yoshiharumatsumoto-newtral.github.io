@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-30",
+  "experiments": [
+    {
+      "id": "impulse-field",
+      "title": "触れた点から、群れへ。",
+      "work_ids": [
+        "dot-threads",
+        "grid-wave",
+        "tile-wave"
+      ],
+      "question": "一つの入力が、離れた点へ時間差で伝わると、面全体の印象はどう変わるか？",
+      "prototype": "同じ点格子・同じ入力位置で、局所反応と伝播反応を比較する。キャンバスを触って、入力後の広がりを観察できる。",
+      "status": "prototype",
+      "demo": "#impulse-demo",
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "spatial-selection",
+      "title": "作品を選ぶ、空間を移動する。",
+      "work_ids": [
+        "light-threads",
+        "cosmic-rings",
+        "parallax"
+      ],
+      "question": "一覧と個別作品の間で位置関係を保つと、鑑賞者はどこにいるかを感じられるか？",
+      "prototype": "既存の画像から詳細への遷移を起点に、一覧へ戻る際のスクロール位置とキーボード焦点を復元し、操作性を比較する。",
+      "status": "proposal",
+      "created_at": "2026-12-30"
+    },
+    {
+      "id": "sound-trace",
+      "title": "音の余韻を、形の記憶に。",
+      "work_ids": [
+        "line-curtain",
+        "sculpture-of-sound",
+        "sound-engine"
+      ],
+      "question": "音が消えた後、視覚の軌跡だけ残ると、別の時間感覚が生まれるか？",
+      "prototype": "自作の音入力に対し、振幅と周波数帯を分けて線の太さと色へ割り当てる。消える速さだけを変えて比較する。",
+      "status": "proposal",
+      "created_at": "2026-12-30"
+    }
+  ]
+}
